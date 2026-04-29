@@ -46,6 +46,10 @@ export default class ReadSitePropertiesWebPartWebPart extends BaseClientSideWebP
   }
 
   public render(): void {
+
+this._findOutEnvironment();
+          this._findOutDisplayMode();
+
     this.domElement.innerHTML = `
       <div class="${ styles.readSitePropertiesWebPart }">
     <div class="${ styles.container }">
@@ -77,8 +81,8 @@ export default class ReadSitePropertiesWebPartWebPart extends BaseClientSideWebP
           </div>
           </div>`;
 
-          this._findOutEnvironment();
-          this._findOutDisplayMode();
+          // this._findOutEnvironment();
+          // this._findOutDisplayMode();
   }
 
   protected get dataVersion(): Version {
